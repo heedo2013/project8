@@ -1,0 +1,16 @@
+*{
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+}
+div.first{
+    background-image: url('./image/about.jpg');
+    color: white;
+}
+div[data-name]{
+    color: rgb(231, 111, 131);
+}
+div.about{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}

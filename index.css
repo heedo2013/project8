@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+div.haraj>p{
+    background-color: orange;
+}
+div.first>h2{
+    color: red;
+}

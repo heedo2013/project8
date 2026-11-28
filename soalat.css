@@ -1,0 +1,23 @@
+*{
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+}
+div.first{
+    background-image: url('image/about.jpg');
+    color: white;
+}
+div.idk{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+div.soalat{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: red;
+}
+div.secend{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+div.orange{
+    color: orangered;
+}
